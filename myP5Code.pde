@@ -1,9 +1,8 @@
 //🟢Setup Procedure - Runs Once to Set The Canvas
 void setup() {
     size(400, 400); 
-    background(200,220,220);
+    background(255, 255, 255);
 }
-
 
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
@@ -11,11 +10,16 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-  
+ //cake
+ fill(122, 61, 26);
+ rect(60, 90, 270, 75);
 
-  
+
+
+
 
 }
+
 
 //🟡Extra FUN Features Ms. Hall Added
 //Proceed with Caution (and Curiosity!)
