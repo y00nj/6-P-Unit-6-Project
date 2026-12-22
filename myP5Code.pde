@@ -11,11 +11,38 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
  //cake
- fill(122, 61, 26);
- rect(60, 90, 270, 75);
+
+ rect(60, 82, 300, 261);
 
 
 
+
+//line
+triangle(50,330, 430,0)
+//line2
+triangle(30,330, 430,0)
+//line3
+triangle(15,330, 430,0)
+
+//line4
+triangle(36,340,61,74)
+//line4
+triangle(30,340,61,74)
+//line4
+triangle(20,340,61,74)
+//line4
+triangle(12,340,61,74)
+
+//line7
+triangle(62,340,357,59)
+triangle(60,70,346,360)
+triangle(60,70,320,360)
+triangle(60,70,290,360)
+triangle(60,70,270,360)
+
+//cricle
+fill(0,75)
+rect(125,150,100,100)
 
 
 }
